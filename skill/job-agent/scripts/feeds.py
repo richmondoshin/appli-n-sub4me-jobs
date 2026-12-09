@@ -11,7 +11,7 @@ import time
 import requests
 
 SESSION = requests.Session()
-SESSION.headers["User-Agent"] = "appli-n-sub4me-research/0.2"
+SESSION.headers["User-Agent"] = "yours-truly-research/0.2"
 
 
 def _get(url, tries=2):

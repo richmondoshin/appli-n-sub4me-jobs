@@ -1,6 +1,6 @@
 {
  "version": 1,
- "note": "Default company list for Appli.n.Sub4me (from worker/companies.py, 24 Nov 2026). Slugs are guesses.",
+ "note": "Default company list for Yours.Truly (from worker/companies.py, 24 Nov 2026). Slugs are guesses.",
  "companies": [
   {
    "name": "Monzo",

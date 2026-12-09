@@ -48,7 +48,7 @@ class FeedUnavailable(Exception):
 
 
 def _default_opener(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "appli-n-sub4me-job-agent/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "yours-truly/1.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read(MAX_BYTES + 1)
 

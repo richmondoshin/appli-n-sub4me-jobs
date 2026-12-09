@@ -1,4 +1,4 @@
-# Shared job index (M7.1). This file runs in the PUBLIC repo richmondoshin/appli-n-sub4me-jobs as
+# Shared job index (M7.1). This file runs in the PUBLIC repo richmondoshin/yours-truly-jobs (appli-n-sub4me-jobs until 9 Dec 2026) as
 # .github/workflows/daily-index.yml. It is kept here as the source; it does not run in this private repo.
 name: Daily job index
 
@@ -28,7 +28,7 @@ jobs:
       - run: python index/build_index.py --out design-uk.json
       - name: Commit if the list changed
         run: |
-          git config user.name "appli-n-sub4me-index"
+          git config user.name "yours-truly-index"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add design-uk.json
           git diff --cached --quiet || git commit -m "Daily job index $(date -u +%F)"
